@@ -1,13 +1,16 @@
 <p id="text">Hello World!</p>
+<input id="inputBox" placeholder="文字を入力">
 <button id="btn">文字を変える</button>
 <button id="reset">リセット</button>
 
 <script>
   document.getElementById("btn").addEventListener("click", () => {
-    document.getElementById("text").textContent = "大成功！";
+    const userText = document.getElementById("inputBox").value;
+    document.getElementById("text").textContent = userText;
   });
 
   document.getElementById("reset").addEventListener("click", () => {
     document.getElementById("text").textContent = "Hello World!";
+    document.getElementById("inputBox".value = "";
   });
 </script>
