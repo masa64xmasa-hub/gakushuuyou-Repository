@@ -1,2 +1,13 @@
 <p id="text">Hello World!</p>
 <button id="btn">文字を変える</button>
+<button id="reset">リセット</button>
+
+<script>
+  document.getElementById("btn").addEventListener("click", () => {
+    document.getElementById("text").textContent = "大成功！";
+  });
+
+  document.getElementById("reset").addEventListener("click", () => {
+    document.getElementById("text").textContent = "Hello World!";
+  });
+</script>
